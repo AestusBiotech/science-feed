@@ -1453,5 +1453,50 @@
   "preprint": false,
   "venue": "ACS Catalysis",
   "image": ""
+ },
+ {
+  "id": "7de47835bced8a60efb6b44f09c8f2c134bc3ebd",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.bioconjchem.6c00499",
+  "original_title": "Triazole-Linked Cholesteryl Glycolipids as Synthetic Glycoconjugates: Head Group and Spacer-Dependent Self-Assembly and Phospholipid Membrane Interactions",
+  "title": "Cholesterol glycolipids that pick their own vesicle shape",
+  "blurb": "Three series of triazole-linked cholesterol glycolipids, click-chemistry made, carrying glucose, mannose, lactose, or maltose headgroups on oligooxyethylene spacers of different lengths. All of them self-assemble into stable unilamellar vesicles, and the headgroup plus spacer combo seems to be what dictates how they sit in a phospholipid membrane. Reads like a structure-property catalog more than a single result, but a useful one if you're building glycoconjugate liposomes.",
+  "lane": "biochem",
+  "published": "2026-11-27",
+  "harvested": "2026-11-28",
+  "score": 88,
+  "preprint": false,
+  "venue": "Bioconjugate Chemistry",
+  "image": ""
+ },
+ {
+  "id": "0d94c2d22e0d7c7226017703a03373cef649b1e9",
+  "source": "pubmed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43103018/",
+  "original_title": "Linker-controlled nuclear delivery strategy for Auger electron- and alpha particle-based radionuclide therapy.",
+  "title": "Making sure Auger and alpha emitters actually land in the nucleus",
+  "blurb": "The whole point of Auger electron and alpha-particle therapy is damage close to where the isotope decays, so this is a linker chemistry strategy built specifically to drive that payload into the nucleus rather than leaving it stuck in the cytoplasm. No numbers to judge yet, just the delivery concept.",
+  "lane": "biochem",
+  "published": "2026-11-23",
+  "harvested": "2026-11-28",
+  "score": 87,
+  "preprint": false,
+  "venue": "Bioorg Chem",
+  "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0045206826013453-ga1.jpg"
+ },
+ {
+  "id": "93058fffb110f8c12ab4b70d51731575841db921",
+  "source": "pubmed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43104505/",
+  "original_title": "Synthesis, preclinical evaluation, and the first-in-human study of [(18)F]AlF-NOTA-FZSR for neuroendocrine neoplasms compared with [(68)Ga]Ga-DOTA-NOC and [(68)Ga]Ga-DOTA-TATE.",
+  "title": "First human data for an 18F NET tracer up against the Ga-68 regulars",
+  "blurb": "[18F]AlF-NOTA-FZSR goes from synthesis through preclinical work to a first-in-human comparison against the standard [68Ga]Ga-DOTA-NOC and [68Ga]Ga-DOTA-TATE for neuroendocrine neoplasms. An 18F tracer would be a real logistics win over generator-made Ga-68 if it actually holds its own against those two head to head.",
+  "lane": "radiopharma",
+  "published": "2026-09-07",
+  "harvested": "2026-11-28",
+  "score": 85,
+  "preprint": false,
+  "venue": "J Nanobiotechnology",
+  "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs12951-026-05004-x/MediaObjects/12951_2026_5004_Figa_HTML.png"
  }
 ]
