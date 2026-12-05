@@ -1,5 +1,24 @@
 [
  {
+  "id": "5b74a7c8bf5df911ae0dbf67305937b5850f97e5",
+  "source": "pubmed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43139976/",
+  "original_title": "Predicting [(225)Ac]Ac-PSMA-CY313 and decay progeny dosimetry using a population pharmacokinetic framework informed by [(64)Cu]Cu-PSMA-CY313 PET/CT.",
+  "title": "Predicting what the alpha emitter does by watching the copper tracer instead",
+  "blurb": "Ac-225-PSMA-CY313 is the actual therapy, but actinium and its decay daughters are awkward to image directly. So the dosimetry gets modeled through a population PK framework built on Cu-64-PSMA-CY313 PET/CT scans of the same molecule, daughters included. Dosimetry by proxy, since the isotope you're treating with isn't the one you can watch.",
+  "lane": "radiopharma",
+  "published": "2026-12-05",
+  "harvested": "2026-12-05",
+  "score": 90,
+  "preprint": false,
+  "venue": "Eur J Nucl Med Mol Imaging",
+  "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00259-026-08317-z/MediaObjects/259_2026_8317_Fig1_HTML.png",
+  "ricky": {
+   "endorsed_at": "2026-12-05T12:05:05+00:00"
+  },
+  "blurb_long": "Ac-225-PSMA-CY313 is the actual therapy, but actinium and its decay daughters are awkward to image directly. So the dosimetry gets modeled through a population PK framework built on Cu-64-PSMA-CY313 PET/CT scans of the same molecule, daughters included. Dosimetry by proxy, since the isotope you're treating with isn't the one you can watch. The assumption is that Cu-64 kinetics predict Ac-225 kinetics — different metal coordination chemistry means real potential for divergence. The clinical dosimetry burden in Ac-225 therapy comes from decay daughters, particularly francium and polonium isotopes, and the model estimates where they accumulate rather than measuring it. It's a clever framework, but how tight population PK assumptions stay across individual variation is the real gate to clinical use."
+ },
+ {
   "id": "66a4991fe2141840e6f96318fbb14024d21177ed",
   "source": "crossref",
   "url": "https://doi.org/10.1021/acs.jmedchem.6c01157",
