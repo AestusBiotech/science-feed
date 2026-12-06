@@ -1,5 +1,24 @@
 [
  {
+  "id": "40083d3b70f960c2c40392b952a4015e3dce8b1d",
+  "source": "crossref",
+  "url": "https://doi.org/10.1080/19420862.2026.2769713",
+  "original_title": "Glycan-mediated site-specific conjugation for antibody-drug conjugates: enzymatic platforms, developability, manufacturing, and clinical translation",
+  "title": "One review, the whole glycan-conjugation ADC playbook",
+  "blurb": "Walks through the enzymatic platforms that attach linkers at defined glycan sites, then developability, manufacturing, and what's actually reached the clinic. A review, not new data, but a useful lay of the land if you're picking a conjugation platform.",
+  "lane": "biochem",
+  "published": "2026-12-05",
+  "harvested": "2026-12-06",
+  "score": 90,
+  "preprint": false,
+  "venue": "mAbs",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2026-12-06T11:36:15+00:00"
+  },
+  "blurb_long": "Walks through the enzymatic platforms that attach linkers at defined glycan sites, covering developability, manufacturing, and clinical translation. The appeal is real: homogeneous ADCs with defined stoichiometry instead of the lysine-conjugation mess, cleaner PK and narrower therapeutic windows. But manufacturing complexity and cost have kept these platforms niche, and the clinical wins are uneven. Some disease areas justify the extra overhead, others don't see enough gain. A review, not new data, but it lays out the actual state of play if you're weighing platforms, so you get practical context instead of just academic comparison."
+ },
+ {
   "id": "5b74a7c8bf5df911ae0dbf67305937b5850f97e5",
   "source": "pubmed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43139976/",
