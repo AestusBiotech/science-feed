@@ -1,0 +1,32 @@
+[
+ {
+  "id": "70bc910f47cb8e98e8caacea80a5e23ebe504768",
+  "source": "openalex",
+  "url": "https://doi.org/10.1039/d6ob01726f",
+  "original_title": "A palladium-catalyzed cascade Heck/Tsuji–Trost reaction of allenamides with α-fluoro α-azaaryl ketones and esters toward functionalized tertiary fluorides",
+  "title": "One palladium cascade, two very different tertiary fluorides",
+  "blurb": "Swap the allenamide and the Heck/Tsuji-Trost cascade branches into different products: N-(2-iodophenyl)allenamides give indole- and azaarene-containing tertiary fluorides from α-fluoro α-azaaryl ketones and esters in good to excellent yields, while the iodobenzoyl version takes a branch-selective path to dihydroisoquinolinones or isoquinolinones instead.",
+  "lane": "org chem",
+  "published": "2026-12-07",
+  "harvested": "2026-12-09",
+  "score": 58,
+  "preprint": false,
+  "venue": "Organic & Biomolecular Chemistry",
+  "image": ""
+ },
+ {
+  "id": "5b2972acc40a3325237a32e9682ce62ea676c006",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.inorgchem.6c05478",
+  "original_title": "Cyclometalated Benzimidazole-Based Theranostic Iridium Complexes: Synthesis, Structure, Computational, Cellular Localization, and Anticancer Aspects",
+  "title": "The bromine that only leaves when the iridium shows up",
+  "blurb": "Five cyclometalated Ir(III) complexes built on benzimidazole ligands, confirmed by HRMS, NMR, and X-ray. The odd part: one ligand's bromine gets swapped out by the solvent only during complexation with [(ppy)2IrCl]2, not when run alone under the same conditions. The series also comes with cellular localization and anticancer data.",
+  "lane": "org chem",
+  "published": "2026-12-09",
+  "harvested": "2026-12-09",
+  "score": 58,
+  "preprint": false,
+  "venue": "Inorganic Chemistry",
+  "image": ""
+ }
+]
