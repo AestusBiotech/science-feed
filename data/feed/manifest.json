@@ -122,10 +122,12 @@
   "chunk-0120.json",
   "chunk-0121.json",
   "chunk-0122.json",
-  "chunk-0123.json"
+  "chunk-0123.json",
+  "chunk-0124.json",
+  "chunk-0125.json"
  ],
- "total": 12287,
- "updated": "2026-12-10T18:14:43+00:00",
+ "total": 12403,
+ "updated": "2026-12-11T19:36:21+00:00",
  "lanes": [
   "org chem",
   "biochem",

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "1d2710e2fafa342d523aed0bbf1cef5880b91a0e",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.jmedchem.6c02661",
+  "original_title": "Targeted Degradation of Oncogenic β-Catenin Protein by Quinone Methide-Stabilized Peptide Degrons",
+  "title": "Tagging beta-catenin for degradation with a peptide that welds itself on",
+  "blurb": "A new spin on hydrophobic tagging degradation: a para-quinone methide linker reacts fast with a linear peptide to lock in an alpha-helical hydrophobic tag, which then flags oncogenic beta-catenin, a long-standing undruggable target, for degradation. Mainly notable as an expansion of the hydrophobic-tag toolkit itself.",
+  "lane": "biochem",
+  "published": "2026-12-11",
+  "harvested": "2026-12-11",
+  "score": 58,
+  "preprint": false,
+  "venue": "Journal of Medicinal Chemistry",
+  "image": ""
+ },
+ {
+  "id": "7b9db8ba4789a1144ae47dfb934323540bcb6e77",
+  "source": "pubmed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168069/",
+  "original_title": "Advancing digital twin models for radiopharmaceutical dosimetry simulations.",
+  "title": "Digital twins for figuring out radiopharmaceutical dosing",
+  "blurb": "Work on digital twin modeling for simulating radiopharmaceutical dosimetry, patient-specific models standing in for dose estimates.",
+  "lane": "radiopharma",
+  "published": "2026-12-01",
+  "harvested": "2026-12-11",
+  "score": 58,
+  "preprint": false,
+  "venue": "Med Phys",
+  "image": ""
+ },
+ {
+  "id": "cbbb9d79f06e2f51eb5ef91a81030c72394d76c4",
+  "source": "rss",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0969804326007608?dgcid=rss_sd_all",
+  "original_title": "Contrasting gross alpha activity concentrations in water and sediment with water-phase <math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si102.svg\" display=\"inline\" id=\"d1e3105\" class=\"math\"><mrow><msup><mrow></mrow><mrow><mn>226</mn></mrow></msup><mi mathvariant=\"normal\">Ra</mi></mrow></",
+  "title": "Gross alpha in water doesn't track gross alpha in the sediment underneath it",
+  "blurb": "Compares gross alpha activity in water against sediment, measured alongside the water's own Ra-226, to see how well one medium predicts the other.",
+  "lane": "methods",
+  "published": "",
+  "harvested": "2026-12-11",
+  "score": 58,
+  "preprint": false,
+  "venue": "",
+  "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0969804326007608-gr1.jpg"
+ }
+]
