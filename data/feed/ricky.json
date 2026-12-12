@@ -1,5 +1,24 @@
 [
  {
+  "id": "a0b1d315016a00871f435ad03a2eb99d09fcd82f",
+  "source": "openalex",
+  "url": "https://doi.org/10.1039/d6im00294c",
+  "original_title": "Linker-dependent performance of gH625–siRNA conjugates enables carrier-free brain delivery and prophylaxis against HSV-1 infection",
+  "title": "The linker, not the peptide, got siRNA into the brain",
+  "blurb": "gH625 peptide-siRNA conjugates skip a delivery carrier entirely, and the linker chemistry turned out to be what mattered: the C12-linked version sustained Nectin1 silencing and cut HSV-1 burden in the brain after just an IV dose. Nectin1 is the virus's own entry receptor, so this reads as prophylaxis, not rescue therapy.",
+  "lane": "biochem",
+  "published": "2027-01-01",
+  "harvested": "2026-12-12",
+  "score": 92,
+  "preprint": false,
+  "venue": "Industrial Chemistry and Materials",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2026-12-12T18:01:48+00:00"
+  },
+  "blurb_long": "gH625 peptide-siRNA conjugates skip a delivery carrier entirely, and the linker chemistry turned out to be what mattered: the C12-linked version sustained Nectin1 silencing and cut HSV-1 burden in the brain after just an IV dose. Nectin1 is the virus's own entry receptor, so this reads as prophylaxis, not rescue therapy. The linker chemistry being critical suggests the design is finnicky. Sustained siRNA silencing that actually cuts viral load is the genuinely hard part—they cleared that. HSV encephalitis is rare enough in the clinic that the population needing prophylaxis is small. It's a clean proof of concept for direct peptide-siRNA conjugates as brain carriers, which is notoriously difficult."
+ },
+ {
   "id": "40083d3b70f960c2c40392b952a4015e3dce8b1d",
   "source": "crossref",
   "url": "https://doi.org/10.1080/19420862.2026.2769713",
