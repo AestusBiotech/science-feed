@@ -1,5 +1,24 @@
 [
  {
+  "id": "7b91312720d86a4debbe176cb2db4cbccbaf7f8c",
+  "source": "rss",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0969805126002660?dgcid=rss_sd_all",
+  "original_title": "Toward <em>in vivo</em> stability: A comparative study of <sup>211</sup>At-labeled small molecular scaffolds",
+  "title": "An At-211 stability bake-off",
+  "blurb": "A side-by-side comparison of small-molecule scaffolds for carrying astatine-211, looking for one that actually stays attached once it's inside a body rather than shedding the isotope en route.",
+  "lane": "radiopharma",
+  "published": "",
+  "harvested": "2026-12-13",
+  "score": 86,
+  "preprint": false,
+  "venue": "",
+  "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0969805126002660-ga1.jpg",
+  "ricky": {
+   "endorsed_at": "2026-12-13T17:08:41+00:00"
+  },
+  "blurb_long": "A side-by-side comparison of small-molecule scaffolds for carrying astatine-211, looking for one that actually stays attached once it's inside a body rather than shedding the isotope en route. At-211 is a solid alpha emitter but notoriously unstable once conjugated; the linker and chelator are make-or-break. When everyone reports stability in their own assay conditions, you get nowhere—this head-to-head comparison under identical conditions tells you which scaffold chemistry actually works better. The catch is that in vitro stability doesn't predict blood or tissue behavior. If one scaffold holds up better than the others here, you've got something to pursue; whether it matters in an actual animal is the next question."
+ },
+ {
   "id": "a0b1d315016a00871f435ad03a2eb99d09fcd82f",
   "source": "openalex",
   "url": "https://doi.org/10.1039/d6im00294c",
