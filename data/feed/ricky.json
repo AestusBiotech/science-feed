@@ -1,5 +1,24 @@
 [
  {
+  "id": "a01cc760fc0851765112efa9aaece49a11e3a9bd",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.oprd.6c00436",
+  "original_title": "Convergent and Robust Assembly of a Complex Linker-Drug for BRM Degrader-Antibody Conjugates",
+  "title": "A BRM degrader-antibody conjugate linker that mostly dodges palladium",
+  "blurb": "Process chemistry for the linker-drug precursor behind BRM degrader-antibody conjugates: the pyridazine fragment swaps expensive palladium catalysis for a three-step, transition-metal-free SNAr sequence, which helps cost and process robustness. The later Miyaura borylation/Suzuki-Miyaura coupling still needs the metal. The endgame uses mild saponification specifically to protect the linker's sensitive citrulline stereocenter. Scale-up chemistry, not new biology.",
+  "lane": "methods",
+  "published": "2026-12-15",
+  "harvested": "2026-12-15",
+  "score": 88,
+  "preprint": false,
+  "venue": "Organic Process Research & Development",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2026-12-15T23:08:15+00:00"
+  },
+  "blurb_long": "Process chemistry for the linker-drug precursor behind BRM degrader-antibody conjugates: the pyridazine fragment swaps expensive palladium catalysis for a three-step, transition-metal-free SNAr sequence, which helps cost and process robustness. The later Miyaura borylation/Suzuki-Miyaura coupling still needs the metal. The endgame uses mild saponification specifically to protect the linker's sensitive citrulline stereocenter. Scale-up chemistry, not new biology. BRM is an emerging protein degradation target, and getting the linker robust matters more than the synthetic elegance. This is the work that decides whether a DAC reaches the clinic or stalls in process development."
+ },
+ {
   "id": "7b91312720d86a4debbe176cb2db4cbccbaf7f8c",
   "source": "rss",
   "url": "https://www.sciencedirect.com/science/article/pii/S0969805126002660?dgcid=rss_sd_all",
