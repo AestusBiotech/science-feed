@@ -1468,5 +1468,38 @@
   "preprint": false,
   "venue": "mAbs",
   "image": ""
+ },
+ {
+  "id": "7992a111fe4abc9fddd19d945ca29cf6004aba10",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.analchem.6c06103",
+  "original_title": "Multidimensional Nontargeted Framework Enables Deep Catabolic Profiling of Cleavable and Noncleavable Antibody-Drug Conjugates In Vitro by LC−HRMS for Preclinical Evaluation",
+  "title": "A nontargeted LC-HRMS method to see what ADCs actually break down into",
+  "blurb": "Built an untargeted, high-throughput catabolite-ID workflow for ADCs and ran it on T-DM1 (noncleavable linker) and SHR-A1811 (cleavable linker) in human liver S9 incubations. The point is comparing how the two linker chemistries actually fall apart rather than assuming from the design on paper. Still in vitro, preclinical.",
+  "lane": "methods",
+  "published": "2026-12-21",
+  "harvested": "2026-12-22",
+  "score": 85,
+  "preprint": false,
+  "venue": "Analytical Chemistry",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2026-12-22T10:15:03+00:00"
+  }
+ },
+ {
+  "id": "b1b2dcc8f20224586c318277a11c1c297545191e",
+  "source": "crossref",
+  "url": "https://doi.org/10.1002/chem.72029",
+  "original_title": "Protodeboronation Enables the Formation of Dimethylsulfonium Cysteine for Controlled One‑Pot Peptide and Protein Modification",
+  "title": "A boronic acid that turns cysteine into a sulfonium handle",
+  "blurb": "Iodomethylboronic acid alkylates cysteine, then protodeboronates to leave behind a dimethylsulfonium cysteine stable enough to isolate rather than a fleeting intermediate. Gives a one-pot route into peptide and protein modification that sidesteps the selectivity problems other cysteine-activation chemistry runs into.",
+  "lane": "org chem",
+  "published": "2026-12-21",
+  "harvested": "2026-12-22",
+  "score": 78,
+  "preprint": false,
+  "venue": "Chemistry – A European Journal",
+  "image": ""
  }
 ]
