@@ -1,0 +1,47 @@
+[
+ {
+  "id": "d2f9e94f717d6f233927a14bd53a9d14ce670963",
+  "source": "crossref",
+  "url": "https://doi.org/10.1038/s42004-026-02327-6",
+  "original_title": "Copper-catalyzed reductive carbonylation with CO2 for aromatic esters and amides",
+  "title": "Copper carbonylation swaps toxic CO for CO2",
+  "blurb": "A copper-catalyzed route to aromatic esters and amides that pulls the carbonyl from CO2 instead of CO gas, skipping the noble metal and the high-pressure rig the usual carbonylation needs. Broad scope and gram-scale runs reported, and it also makes 13C-labeled carbonyls, which drug discovery actually wants for tracer work.",
+  "lane": "org chem",
+  "published": "2026-12-22",
+  "harvested": "2026-12-23",
+  "score": 60,
+  "preprint": false,
+  "venue": "Communications Chemistry",
+  "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42004-026-02327-6/MediaObjects/42004_2026_2327_Fig1_HTML.png"
+ },
+ {
+  "id": "cbac0e0908b93600f0d31883fdbd81516370697a",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.inorgchem.6c04704",
+  "original_title": "Design Strategies to Exploit Electronic Spin States in Metal-Organic Frameworks",
+  "title": "Designing MOFs around their unpaired electrons",
+  "blurb": "Three ways to make electronic spin a deliberate MOF design feature rather than an afterthought. The clearest: infiltrating MOFs with metastable AlH3 to form AlH2:bipyridyl radicals that either boost hydrogen storage by nucleating AlxHy clusters, or, parked next to open metal sites, do CO2 reduction instead. Spin states are still underused in MOF design, so this is mostly a case for why that should change.",
+  "lane": "org chem",
+  "published": "2026-12-23",
+  "harvested": "2026-12-23",
+  "score": 60,
+  "preprint": false,
+  "venue": "Inorganic Chemistry",
+  "image": ""
+ },
+ {
+  "id": "188cc96a1fb44570aba0b2938b8caece6023c7e3",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.biochem.6c00723",
+  "original_title": "Fur7-Catalyzed Reverse C -Prenylation in Furaquinocin Biosynthesis via O -Prenylation Followed by a Claisen Rearrangement",
+  "title": "This prenyltransferase builds its C-C bond the long way around",
+  "blurb": "Fur7 attaches a geranyl group to the furaquinocin precursor MMT to form a C-C bond, but it turns out to do it indirectly: O-prenylation first, then a Claisen rearrangement to land the carbon where it needs to go. Nobody had solved Fur7's structure before, so working out the mechanism this way is the actual news here.",
+  "lane": "biochem",
+  "published": "2026-12-22",
+  "harvested": "2026-12-23",
+  "score": 60,
+  "preprint": false,
+  "venue": "Biochemistry",
+  "image": ""
+ }
+]
