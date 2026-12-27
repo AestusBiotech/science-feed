@@ -1,5 +1,24 @@
 [
  {
+  "id": "d819b06711ff4c102f572e1d975f1a7827201f2b",
+  "source": "openalex",
+  "url": "https://doi.org/10.1021/jasms.6c00335",
+  "original_title": "Conjugation Location-Dependent Stability Shifts in Antibody-Drug Conjugate Mimics Revealed by Collision-Induced Unfolding",
+  "title": "Where you stick the drug changes how the antibody folds",
+  "blurb": "Native ion mobility-mass spec on ADC mimics shows conjugation site, not just drug-to-antibody ratio, shifts how the antibody unfolds under collision. Most higher-order-structure assays average across every proteoform in the vial, so this is a rare look at whether the conjugation site itself is quietly messing with stability.",
+  "lane": "biochem",
+  "published": "2026-12-26",
+  "harvested": "2026-12-27",
+  "score": 93,
+  "preprint": false,
+  "venue": "Journal of the American Society for Mass Spectrometry",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2026-12-27T09:58:21+00:00"
+  },
+  "blurb_long": "Native ion mobility-mass spec on ADC mimics shows conjugation site, not just drug-to-antibody ratio, shifts how the antibody unfolds under collision. Most higher-order-structure assays average across every proteoform in the vial, so this is a rare look at whether the conjugation site itself is quietly messing with stability. They found it does — different sites produced measurably different unfolding patterns, which matters because if one site stresses the fold more than another, it shifts half-life, clearance, and immune recognition. It's still synthetic links in a mass spec, though, so whether IM-MS patterns predict actual drug performance in vivo remains unseen. If they do, conjugation site becomes another lever on efficacy that conventional assays have been averaging away."
+ },
+ {
   "id": "7992a111fe4abc9fddd19d945ca29cf6004aba10",
   "source": "crossref",
   "url": "https://doi.org/10.1021/acs.analchem.6c06103",
