@@ -1486,5 +1486,20 @@
   "preprint": false,
   "venue": "Chemical Communications",
   "image": ""
+ },
+ {
+  "id": "82e64045e09514a7797991626d735d4fa70b390a",
+  "source": "pubmed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245707/",
+  "original_title": "Single-methylene extension of a peptide-based protochelin analogue affords an inert and versatile chelation platform for (45)Ti(iv).",
+  "title": "One extra carbon locks down Ti-45 chelation",
+  "blurb": "Stretching a peptide-based protochelin mimic (a bacterial siderophore scaffold) by a single methylene group turns it into a chelator that holds onto Ti-45(IV) tightly and works across different versions of the scaffold. Ti-45 is still a niche PET isotope, but inert chelation is usually the part that breaks.",
+  "lane": "radiopharma",
+  "published": "2026-12-07",
+  "harvested": "2026-12-29",
+  "score": 85,
+  "preprint": false,
+  "venue": "Chem Sci",
+  "image": ""
  }
 ]
