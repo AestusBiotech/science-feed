@@ -1,5 +1,24 @@
 [
  {
+  "id": "f18f4345e2530d108797b392d9a5be3a8ca2dc6a",
+  "source": "pubmed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43254233/",
+  "original_title": "Linker chemistry as a core regulator of antibody-drug conjugates: Recent advances and design principles.",
+  "title": "The linker is quietly running the whole ADC show",
+  "blurb": "A review making the case that linker chemistry, not the antibody or the payload, is the real lever on ADC safety and efficacy, and rounding up the design principles the field has settled on so far.",
+  "lane": "biochem",
+  "published": "2026-12-29",
+  "harvested": "2026-12-30",
+  "score": 92,
+  "preprint": false,
+  "venue": "J Control Release",
+  "image": "https://ars.els-cdn.com/content/image/1-s2.0-S0168365926010746-ga1.jpg",
+  "ricky": {
+   "endorsed_at": "2026-12-30T10:50:35+00:00"
+  },
+  "blurb_long": "A review making the case that linker chemistry, not the antibody or the payload, is the real lever on ADC safety and efficacy, and rounding up the design principles the field has settled on. The linker controls whether the drug releases in circulation, a safety liability, or stays intact until hitting the target. It also determines whether you need bystander killing to reach a therapeutic window or whether target-cell death alone is enough, which fundamentally changes the risk calculation. Standard designs trade off cleavable vs. non-cleavable, peptide triggers, and release kinetics, and those constraints compound across different payloads. The practical result: you can optimize just the linker and hit a wider window or lower off-target toxicity without reshuffling antibody or payload. It's synthesizing principles the field already knows rather than new science, but if you haven't been thinking hard about linker, it's worth reading."
+ },
+ {
   "id": "d819b06711ff4c102f572e1d975f1a7827201f2b",
   "source": "openalex",
   "url": "https://doi.org/10.1021/jasms.6c00335",
