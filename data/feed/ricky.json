@@ -1,5 +1,24 @@
 [
  {
+  "id": "210ea1730fd6e6e597696dbf2419e5e34b004631",
+  "source": "openalex",
+  "url": "https://doi.org/10.54963/ssi.117991",
+  "original_title": "Anchor, Bridge, and Release: Sustainable Aqueous C–S Bond Formation for Antibody–Drug and Antibody–Oligonucleotide Conjugates",
+  "title": "Teaching C–S bond formation to work in water, on a folded antibody",
+  "blurb": "Maleimide-thiol and NHS-lysine chemistry built the ADC field but neither was ever designed for a folded immunoglobulin sitting in near-neutral aqueous buffer. This review rounds up the fixes aimed at that mismatch: aqueous maleimide and disulfide-rebridging chemistry, thiol-responsive release, thiol-ene and metal-mediated S-arylation, with water treated as both a requirement and a selling point. It's a review, so no new chemistry here, just the state of the art collected in one place.",
+  "lane": "biochem",
+  "published": "2026-12-30",
+  "harvested": "2026-12-31",
+  "score": 92,
+  "preprint": false,
+  "venue": "Sustainable Science and Innovation",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2026-12-31T10:31:26+00:00"
+  },
+  "blurb_long": "Maleimide-thiol and NHS-lysine chemistry built the ADC field but neither was ever designed for a folded immunoglobulin sitting in near-neutral aqueous buffer. This review rounds up the fixes aimed at that mismatch: aqueous maleimide and disulfide-rebridging chemistry, thiol-responsive release, thiol-ene and metal-mediated S-arylation, with water treated as both a requirement and a selling point. It's a review, so no new chemistry here, just the state of the art collected in one place. The core tension is selectivity: dumping the drug at target but nowhere else is still the bottleneck, and these chemistries represent different bets on how to manage it. Metal-promoted S-arylation trades stability for programmable release, responsive linkers bet on target-specific triggers, and disulfide rebridging tries to use the protein scaffold itself. None of them has closed the therapeutic window yet, but having the approaches mapped in one place beats hunting for which one might work for your target."
+ },
+ {
   "id": "f18f4345e2530d108797b392d9a5be3a8ca2dc6a",
   "source": "pubmed",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43254233/",

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "66f7dc009d7eaecf7fc2e9d1413e73213a44812a",
+  "source": "pubmed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43256780/",
+  "original_title": "Silk fibroin methacrylate (SilMA) and gelatin methacryloyl (GelMA) based hydrogels for corneal transplantation applications.",
+  "title": "Silk and gelatin methacrylate hydrogels for corneal transplants",
+  "blurb": "A hydrogel pairing silk fibroin methacrylate with gelatin methacryloyl, aimed at corneal transplantation, combining silk's mechanical strength with gelatin's cell-friendliness.",
+  "lane": "biochem",
+  "published": "2026-12-30",
+  "harvested": "2026-12-31",
+  "score": 60,
+  "preprint": false,
+  "venue": "J Biomater Appl",
+  "image": ""
+ },
+ {
+  "id": "53604774a547296eb7ef84f3a513e7cbe7e7e6bf",
+  "source": "chemrxiv",
+  "url": "https://doi.org/10.26434/chemrxiv.15015294/v1",
+  "original_title": "tert -Butyl-tetramethylcyclopentadienyl aluminium: An Al(I) derivative based on a readily available cyclopentadiene",
+  "title": "A more soluble Al(I) Cp*, built from a cheap cyclopentadiene",
+  "blurb": "Swap in a tert-butyl-tetramethylcyclopentadienyl ligand and the resulting Al(I) complex actually dissolves in organic solvents, unlike the parent Cp* version. It's tetrameric in the solid state but mostly monomeric in solution per 27Al NMR, and variable-temperature NMR plus computation pin down that monomer/tetramer equilibrium.",
+  "lane": "org chem",
+  "published": "2026-12-30",
+  "harvested": "2026-12-31",
+  "score": 60,
+  "preprint": true,
+  "venue": "ChemRxiv",
+  "image": ""
+ }
+]
