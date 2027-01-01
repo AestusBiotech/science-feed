@@ -1,5 +1,24 @@
 [
  {
+  "id": "58303e94cd030eddbbc437ec99e0dedfd06a9605",
+  "source": "chemrxiv",
+  "url": "https://doi.org/10.26434/chemrxiv.15015323/v1",
+  "original_title": "Water-Accelerated Photocatalytic Synthesis of Sulfilimine Conjugates with Tunable Cleavability",
+  "title": "A bioconjugation linker that's also a built-in release switch",
+  "blurb": "Photocatalytic sulfilimine conjugation that skips metal catalysts, using hydroxamates as nitrene precursors and light to generate free triplet nitrenes directly. Water isn't just the solvent here, it speeds the reaction via hydrogen bonding to the precursor, and the sulfilimine bond it forms can be tuned for how easily it cleaves later. A linker that's also a release valve, built into the same bond instead of bolted on.",
+  "lane": "org chem",
+  "published": "2026-12-31",
+  "harvested": "2027-01-01",
+  "score": 88,
+  "preprint": true,
+  "venue": "ChemRxiv",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2027-01-01T10:59:52+00:00"
+  },
+  "blurb_long": "Photocatalytic sulfilimine conjugation that skips metal catalysts, using hydroxamates as nitrene precursors and light to generate free triplet nitrenes directly. Water isn't just the solvent here, it speeds the reaction via hydrogen bonding to the precursor, and the sulfilimine bond it forms can be tuned for how easily it cleaves later. A linker that's also a release valve, built into the same bond instead of bolted on. The computational and experimental evidence backs the H-bonding story. For ADCs or radiopharmaceuticals, this integrates both assembly and cleavability in a single bond, sidestepping the usual linker-plus-trigger design. Whether you can reliably tune the cleavability—set specific release rates rather than just observing that it cleaves at different rates—is what would make or break this as a real tool."
+ },
+ {
   "id": "210ea1730fd6e6e597696dbf2419e5e34b004631",
   "source": "openalex",
   "url": "https://doi.org/10.54963/ssi.117991",
