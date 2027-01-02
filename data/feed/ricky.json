@@ -1,5 +1,24 @@
 [
  {
+  "id": "c7228db1f6c712371843196fc57a7827798be908",
+  "source": "crossref",
+  "url": "https://doi.org/10.1021/acs.bioconjchem.6c00453",
+  "original_title": "Proximity Directs Microbial Transglutaminase Site Selectivity in Native Antibody Modification",
+  "title": "Proximity, not enzyme preference, picks the antibody tag site",
+  "blurb": "Follow-up on their Lys65-specific tagging of trastuzumab using a transglutaminase fused to Fab-binding protein G: the site selectivity turns out to come from where that fusion physically tethers the enzyme, not from any intrinsic preference of the transglutaminase itself. Move the anchor and you'd presumably move the site.",
+  "lane": "biochem",
+  "published": "2027-01-01",
+  "harvested": "2027-01-02",
+  "score": 89,
+  "preprint": false,
+  "venue": "Bioconjugate Chemistry",
+  "image": "",
+  "ricky": {
+   "endorsed_at": "2027-01-02T10:06:05+00:00"
+  },
+  "blurb_long": "Follow-up on their Lys65-specific tagging of trastuzumab using a transglutaminase fused to Fab-binding protein G: the site selectivity turns out to come from where that fusion physically tethers the enzyme, not from any intrinsic preference of the transglutaminase itself. Move the anchor and you'd presumably move the site. That mechanistic clarity matters because proximity-based design is more tractable than engineering enzyme specificity — you position the catalyst where you want it, not the other way around. Antibody structure complicates the generalization though: each presents lysines at different distances and angles, so what moves the tether in trastuzumab might move it somewhere else in another IgG. Still, this clarifies a design principle worth borrowing for future proximity-driven conjugation schemes."
+ },
+ {
   "id": "58303e94cd030eddbbc437ec99e0dedfd06a9605",
   "source": "chemrxiv",
   "url": "https://doi.org/10.26434/chemrxiv.15015323/v1",
